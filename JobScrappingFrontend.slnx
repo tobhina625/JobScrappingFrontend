@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JobScrappingFrontend.Shared/JobScrappingFrontend.Shared.csproj" />
+  <Project Path="JobScrappingFrontend.Web/JobScrappingFrontend.Web.csproj" />
+  <Project Path="JobScrappingFrontend/JobScrappingFrontend.csproj" />
+</Solution>
